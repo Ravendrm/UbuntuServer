@@ -1,1 +1,1 @@
-# UbuntuServer
+Ubuntu Server Notes
